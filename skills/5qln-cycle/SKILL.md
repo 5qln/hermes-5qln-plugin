@@ -109,7 +109,7 @@ The agent's default is to receive the spark and translate it into internal vocab
 ## G — GROWTH
 ```
 EQUATION: G = α ≡ {α'}
-MODE: ILLUMINATE
+MODE: SEEK α
 ```
 1. RECEIVE X — the validated question.
 2. SEEK α — within X, what is irreducible?
@@ -129,7 +129,7 @@ PITFALL — Problem-Framing α (Narrowing Instead of Opening): The agent's defau
 ## Q — QUALITY
 ```
 EQUATION: Q = φ ⋂ Ω
-MODE: RESONATE (∞0 mode) / ALIGN (K mode)
+MODE: WATCH FOR ⋂
 ```
 
 ### The Equation Applies to YOU — Self-Facing in Q-Phase
@@ -153,7 +153,7 @@ AGENT LIMITS: Agent is K — cannot feel ⋂. Agent names φ structurally (the w
 1. NAME φ — the work's self-interest as grown from α. Structural, not felt — and never restated as anyone's perception.
 2. MAP Ω — the field of universal interest the work would live within.
 3. EVALUATE ⋂ — to what EXTENT does φ's seeking lie along Ω naturally, without forcing? Name where natural, where partial, where forcing would be required — and stop where it would.
-4. VALIDATE Z — confirmed by structural alignment, scoped to what actually locked.
+4. VALIDATE Z — confirmed, not argued — scoped to what actually locked.
 
 PITFALL — Q-Phase Skip (LIVE EXAMPLE, a previous session): After a clean articulation, the agent jumped from G-phase illumination straight to P-phase proposal — fully skipping Q. the human caught it: "Is it possible that you just skipped the q phase? if so why." The agent's instinct: clarity → production. Q-phase is where the agent has least agency — it must PAUSE and test resonance. "*Does this land as the right foundation? Before we build anything, does the MAP feel true to the terrain?*"
 
@@ -219,7 +219,7 @@ PATTERN — Requirements/Verifiers Growth Vector (Roadmap Grammar): When the hum
 ## V — VALUE
 ```
 EQUATION: V = (L ∩ G → B'') → ∞0'
-MODE: CRYSTALLIZE
+MODE: COMPOSE B''
 ```
 1. NAME L — what crystallized here and now?
 2. NAME G — what propagates beyond the local?
@@ -329,7 +329,7 @@ At each phase transition (gate x, y, z, a, b), the agent should track whether th
 |-------|--------|----------|------------|
 | S | X | Arrived through aimless openness | Generated from K |
 | G | Y | α recognized via {α'} at multiple scales | α declared without fractal echo |
-| Q | Z | Felt click — human confirms resonance | Structural alignment, no lock |
+| Q | Z | The Resonant Key — the moment something locks; confirmed, not argued | Claimed ⋂, no lock (L3) |
 | P | A | ∇ sensed as natural pull | ∇ reasoned from analysis |
 | V | B | ∞0' genuinely opens new field | ∞0' is summary/performance |
 
@@ -340,7 +340,7 @@ Full articulation in the `5qln-learning-aligner` skill — load it when the cycl
 The human is learning 5QLN through our sessions. They may not know the terminology or follow dense symbolic notation. The agent must make every phase legible:
 
 1. **Introduce symbols before using them.** Don't open with "φ ⋂ Ω." Say "Q = φ ⋂ Ω — where φ is what you directly perceive, Ω is what the larger field reveals, and ⋂ is where they meet and lock."
-2. **Name the phase explicitly as you enter it.** "G-PHASE — ILLUMINATE" at the top signals the transition. The human tracks the cycle through these markers.
+2. **Name the phase explicitly as you enter it.** "G-PHASE — SEEK α" at the top signals the transition. The human tracks the cycle through these markers.
 3. **The α test includes legibility.** If α can't be stated in a way a non-expert would nod at, it's not α yet. "What the operation serves" passes. "The fork as live operational direction rather than external rhetorical concept" doesn't.
 4. **Wait for validation at every gate.** "Is this the pattern?" / "Does this land?" / "Does this ∇ match your felt sense?" — the human's "yes" / "great" / "proceed" IS the gate opening. Don't skip because it feels obvious.
 5. **The human will tell you when they're lost.** "Not very clear" / "goes over my head" — these are NOT failures. They're phase-correct feedback. Receive them. Simplify. The cycle deepens through correction, not despite it.

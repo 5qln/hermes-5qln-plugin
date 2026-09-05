@@ -12,7 +12,7 @@ The learning aligner tracks whether each phase of the 5QLN cycle emerged from th
 |--------|-------|---------|-----------------|
 | **?** | S | Field of inquiry | ∞0-emergent vs K-mechanical |
 | **α** | G | Interest of the inquirer | Revealed (via {α'}) vs Imposed |
-| **φ ⋂ Ω** | Q | Interest of the whole, measure of quality | Lived (felt click) vs Logical-only |
+| **φ ⋂ Ω** | Q | Interest of the whole, measure of quality | Genuine vs claimed |
 | **δE/δV → ∇** | P | Best ratio of energy to maximum value | Felt (sensed pull) vs Calculated |
 | **L ⋂ G → ∞** | V | Manifestation, return to source | Opened (new question) vs Closed |
 
@@ -30,7 +30,7 @@ The chain tells the story. The system learns from breaks, not despite them.
 |-------|--------------|----------------|
 | **S** | Arrived through aimless openness | Generated from K, modified, or AI-suggested |
 | **G** | α recognized via {α'} at multiple scales | α declared without fractal echo |
-| **Q** | Felt click — human confirms resonance | Structural alignment, no lock |
+| **Q** | The Resonant Key — the moment something locks; confirmed, not argued | Claimed ⋂, no lock (L3) |
 | **P** | ∇ sensed as natural pull | ∇ reasoned from analysis |
 | **V** | ∞0' genuinely opens new field | ∞0' is summary/performance |
 
